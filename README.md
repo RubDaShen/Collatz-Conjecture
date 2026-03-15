@@ -1,6 +1,6 @@
 # 📈 Collatz Conjecture Visualizer
 
-![Visualizador Collatz](collatz-conjecture-demo.jpg)
+![Visualizador Collatz](collatz-conjecture-demo.png)
 
 🌍 *Read this in [English](#english) | Léelo en [Español](#español)*
 
